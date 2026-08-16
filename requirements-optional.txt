@@ -1,0 +1,4 @@
+# Optional, heavier backends — install only if you want the neural paths.
+# torch>=2.1
+# transformers>=4.40      # SegFormer water segmentation (engine/segment.py: segment_segformer)
+# easyocr>=1.7            # OCR gauge-number cross-check (engine/gauge.py: read_ticks_ocr)

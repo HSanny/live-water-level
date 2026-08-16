@@ -1,0 +1,9 @@
+{
+  "frames": 200,
+  "median_abs_px_error": 1.0,
+  "p90_abs_px_error": 1.0,
+  "within_3px_pct": 99.0,
+  "mae_metre": 0.085,
+  "within_0_1m_pct": 99.0,
+  "note": "Classical pipeline on synthetic gauge frames. No trained weights, no proprietary data."
+}

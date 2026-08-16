@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+annotated.png
+audit.log
+data/demo_public/synthetic_gauge.png
+data/demo_public/calibration.json
+.DS_Store
+*.egg-info/
+.pytest_cache/
+
+# --- never commit trained weights or non-public data ---
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.onnx
+*.pb
+data/private/
+data/public/
